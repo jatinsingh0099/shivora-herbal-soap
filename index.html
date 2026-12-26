@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHIVORA Herbal Soap</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,serif;background:#F5F0E7;color:#252321}
+header{text-align:center;padding:25px;background:#35151F;color:#F5F0E7}
+header h1{letter-spacing:5px;margin:5px}
+header p{color:#C6A46A}
+.hero{text-align:center;background:#35151F;color:white;padding:65px 20px}
+.hero h2{font-size:34px;color:#EAE1D3}
+.hero p{line-height:1.7}
+button{background:#C6A46A;color:#35151F;border:0;padding:13px 25px;font-weight:bold;cursor:pointer}
+section{padding:35px 18px;text-align:center}
+.products{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.product{background:white;padding:20px;width:280px;border:1px solid #C6A46A}
+.product h3{color:#35151F}
+.price{font-size:22px;color:#35151F}
+.old{text-decoration:line-through;color:#777;font-size:15px}
+footer{background:#35151F;color:#F5F0E7;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>SHIVORA</h1>
+<p>HERBAL SOAP</p>
+</header>
+<div class="hero">
+<h2>Nature's Heritage.<br>The Art of Pure Luxury.</h2>
+<p>Experience the beauty of nature with our premium herbal soaps.</p>
+<button onclick="document.getElementById('products').scrollIntoView()">SHOP NOW</button>
+</div>
+<section id="products">
+<h2>OUR COLLECTION</h2>
+<div class="products">
+<div class="product">
+<h3>Neem Herbal Soap</h3>
+<p>Nature-inspired herbal care</p>
+<p>100g</p>
+<p class="price">₹216 <span class="old">₹240</span></p>
+<button onclick="order('Neem Herbal Soap')">ORDER NOW</button>
+</div>
+<div class="product">
+<h3>Rose Herbal Soap</h3>
+<p>Gentle rose-inspired luxury</p>
+<p>100g</p>
+<p class="price">₹216 <span class="old">₹240</span></p>
+<button onclick="order('Rose Herbal Soap')">ORDER NOW</button>
+</div>
+</div>
+<p>First order offer: 10% OFF</p>
+</section>
+<section>
+<h2>THE SHIVORA PROMISE</h2>
+<p>Inspired by nature. Crafted for everyday luxury.</p>
+<p>Premium herbal soap | 100g</p>
+<p>Delivery across India</p>
+</section>
+<footer>
+<h2>SHIVORA</h2>
+<p>Nature's Heritage. The Art of Pure Luxury.</p>
+<p>© 2026 SHIVORA Herbal Soap</p>
+</footer>
+<script>
+function order(product){
+alert("Thank you for choosing "+product+". Online payment and order service will be available after setup.");
+}
+</script>
+</body>
+</html>
